@@ -31,6 +31,6 @@ So this script automatically scans the README.md and highlights any .sql file na
 
 ## Future Improvements
 
-Ask user for clone location
-Support for private repos
-Check if folder already exists
+- Ask user for clone location
+- Support for private repos
+- Check if folder already exists
